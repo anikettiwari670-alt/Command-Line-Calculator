@@ -6,7 +6,7 @@ st.write("Choose an operation and enter numbers below:")
 
 menu = st.selectbox(
     "Choose an option:",
-    (1, 2, 3, 4, 5),
+    (1, 2, 3, 4),
     format_func=lambda x: {
         1: "Addition",
         2: "Subtraction",
