@@ -1,13 +1,13 @@
-# Command-Line-Calculator
+# Simple Calculator (Streamlit)
 
-# 🔢 Simple Calculator
+Repository: `Command-Line-Calculator`
 
-A simple, interactive web-based calculator developed using **Python and Streamlit**. The application allows users to perform basic arithmetic operations through an easy-to-use interface.
+A simple, interactive web-based calculator developed using **Python and Streamlit**. Despite the repository name, the current application is a browser-based Streamlit app, not a terminal-only command-line program. The application allows users to perform basic arithmetic operations through an easy-to-use interface.
 
 ## 🚀 Features
 
 - **Addition:** Calculate the sum of two numbers.
-- **Subtraction:** Calculate the positive difference between two numbers.
+- **Subtraction:** Subtract the second number from the first; negative results are preserved.
 - **Multiplication:** Multiply two numbers.
 - **Division:** Divide two numbers with zero-division error handling.
 - **Interactive Interface:** Select operations and enter numbers using Streamlit widgets.
